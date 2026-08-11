@@ -1,0 +1,43 @@
+Time=0
+
+A=1010
+B=0011
+sel=000
+Output=1101   (Addition)
+
+Time=10
+
+sel=001
+Output=0111   (Subtraction)
+
+Time=20
+
+sel=010
+Output=0010   (AND)
+
+Time=30
+
+sel=011
+Output=1011   (OR)
+
+Time=40
+
+sel=100
+Output=1001   (XOR)
+
+Time=50
+
+sel=101
+Output=0101   (NOT A)
+
+Time=60
+
+sel=110
+Output=0100   (Left Shift)
+
+Time=70
+
+sel=111
+Output=0101   (Right Shift)
+
+Simulation Completed Successfully
